@@ -1,5 +1,3 @@
-# Glossary
-
 ### Observatory (o9y)
 * The application used to interact with and observe "Subjects"
 ### Habitat
